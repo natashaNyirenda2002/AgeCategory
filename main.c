@@ -24,15 +24,15 @@ int main()
     }
     else if (age < 13)
     { // child condition
-        printf("You are a child! 👶🏽\n");
+        printf("You are a child!\n");
     }
     else if (age >= 13 && age <= 19)
     { // teenage condition
-        printf("You are a teenager! 👧🏽👦🏽\n");
+        printf("You are a teenager!\n");
     }
     else
     { // adult by default
-        printf("You are an adult! 👩🏽‍🦱👨🏽\n");
+        printf("You are an adult!\n");
     }
 
     return 0; // End
